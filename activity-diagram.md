@@ -1,5 +1,4 @@
 
-
 # Activity Diagram — UC-05
 
 ```mermaid
@@ -29,17 +28,17 @@ flowchart TD
     M3 --> End3([Кінець])
 
     K -- Ні --> N[Додати гру до бібліотеки]
-    N --> Fork[" "]
+    N --> Fork["FORK — запуск паралельних дій"]
 
     Fork --> Q[Оновити відображення бібліотеки]
     Fork --> S[Надіслати повідомлення про успішне додавання]
 
-    S --> U[Продовжити процес без очікування відповіді]
-    Q --> Join[" "]
+    S --> U[Продовжити без очікування відповіді]
+    Q --> Join["JOIN — очікування завершення обох гілок"]
     U --> Join
 
     Join --> End4([Кінець])
 
-    classDef bar fill:#222,stroke:#222,color:#222;
+    classDef bar fill:#333,stroke:#888,color:#fff,font-weight:bold;
     class Fork,Join bar;
 ```
